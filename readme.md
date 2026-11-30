@@ -80,6 +80,7 @@ gcc -Wall -Wextra -o main main.c
 | [C++ Module 1](c++/Module-1/readme.md) | Introduction to C++ — `cout` / `cin`, `using namespace std`, casting and ASCII, `setprecision`, conditions, `switch`, `<algorithm>` helpers, whole-line input | ✓ | — |
 | [C++ Module 2](c++/Module-2/readme.md) | Dynamic Memory Allocation — stack vs heap, `new` / `delete`, dynamic arrays, returning heap memory from functions | ✓ | — |
 | [C++ Module 3](c++/Module-3/readme.md) | Class and Object — constructors, `this`, returning objects, dangling pointers, dynamic objects, `sort()` | ✓ | — |
+| [C++ Module 5](c++/Module-5/readme.md) | String Class — structure, capacity/modifier methods, iterators, `getline()` + `cin.ignore()`, `stringstream` word splitting | ✓ | ✓ |
 | [C++ Mid-Exam](c++/Mid-Exam/readme.md) | 5-problem contest set: sort twice, `sort_it()` returning a heap array, frequency sort with EOF input, best-student class, three-sum | ✓ | — |
 
 ### Extra Practice Sets
@@ -141,10 +142,11 @@ At the end of each note you will find:
 | Test Contest (5-problem practice set) | ✅ done |
 | C++ track — Module 1 (intro to C++) | ✅ done |
 | C++ track — Modules 2–3 (dynamic memory, class & object) + Mid-Exam | ✅ done |
+| C++ track — Module 5 (string class) | ✅ done |
 
-**Current stage:** finished the C++ mid-term — the C track is complete through the final exam,
-and the C++ for DSA track has covered Modules 1–3 plus its Mid-Exam. Next up: Module 05 (String
-Class) and the rest of the C++ track as they come.
+**Current stage:** finished C++ Module 05 (String Class) — the C track is complete through the
+final exam, and the C++ for DSA track has covered Modules 1–3, its Mid-Exam, and Module 05.
+Next up: Module 06 (More about class and string) and the rest of the C++ track as they come.
 
 ---
 

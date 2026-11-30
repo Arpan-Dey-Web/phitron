@@ -114,7 +114,7 @@ Legend:
 
 | Date | Official module | Title | My work |
 | ---- | --------------- | ----- | ------- |
-| Sat, Nov 28 | Module 05 | String Class In C++ | ⬜ no folder |
+| Sat, Nov 28 | Module 05 | String Class In C++ | [c++/Module-5](c++/Module-5/) ✅ |
 | Sun, Nov 29 | Module 06 | More about class and string | ⬜ no folder |
 | Mon, Nov 30 | Module 6.5 | week 01 practice day 01 | ⬜ no folder |
 | Tue, Dec 1 | Module 07 | Array of objects | ⬜ no folder |
@@ -122,8 +122,8 @@ Legend:
 | Thu, Dec 3 | Module 08 | Final Exam | ⬜ no folder |
 | Fri, Dec 4 | — | No Module | — |
 
-> Week 2 was still ahead when this was last updated — Modules 05–08 get their folders as the
-> sessions happen.
+> Week 2 was still ahead when this was last updated — Modules 06–08 get their folders as the
+> sessions happen. (Module 05's notes live in `c++/Module-5`, numbered to match the outline.)
 
 ---
 
@@ -143,6 +143,7 @@ full mapping:
 | Module 6.5 + 7.5 — week 2 practice | `week-2(problem-solving)` | both days in one folder |
 | Module 10.5 / 11.5 / 14.5 — practice days | `Module-10.5-Practice`, `Module-11.5(Extra-Practice)`, `Module-14.5(extraPractice)` | same numbers, longer names |
 | Module 04 — Mid Term Exam (C++) | `c++/Mid-Exam` | C++ track, exam folder |
+| Module 05 — String Class (C++) | `c++/Module-5` | C++ track, folder number matches the official module |
 
 **Practice days with no folder — C track:** Module 2.5, 15.5, 18.5, 19.5.
 **C++ track:** Module 2.5 (notes live in `c++/Module-2`), 3.5, 6.5, 7.5 — those sessions
