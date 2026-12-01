@@ -115,15 +115,16 @@ Legend:
 | Date | Official module | Title | My work |
 | ---- | --------------- | ----- | ------- |
 | Sat, Nov 28 | Module 05 | String Class In C++ | [c++/Module-5](c++/Module-5/) ✅ |
-| Sun, Nov 29 | Module 06 | More about class and string | ⬜ no folder |
+| Sun, Nov 29 | Module 06 | More about class and string | [c++/Module-6](c++/Module-6/) ✅ |
 | Mon, Nov 30 | Module 6.5 | week 01 practice day 01 | ⬜ no folder |
 | Tue, Dec 1 | Module 07 | Array of objects | ⬜ no folder |
 | Wed, Dec 2 | Module 7.5 | week 01 practice day 02 | ⬜ no folder |
 | Thu, Dec 3 | Module 08 | Final Exam | ⬜ no folder |
 | Fri, Dec 4 | — | No Module | — |
 
-> Week 2 was still ahead when this was last updated — Modules 06–08 get their folders as the
-> sessions happen. (Module 05's notes live in `c++/Module-5`, numbered to match the outline.)
+> Week 2 was still ahead when this was last updated — Modules 07–08 get their folders as the
+> sessions happen. (Module 05 lives in `c++/Module-5`, Module 06 in `c++/Module-6` — folder
+> numbers match the official modules.)
 
 ---
 

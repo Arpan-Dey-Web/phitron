@@ -81,6 +81,7 @@ gcc -Wall -Wextra -o main main.c
 | [C++ Module 2](c++/Module-2/readme.md) | Dynamic Memory Allocation — stack vs heap, `new` / `delete`, dynamic arrays, returning heap memory from functions | ✓ | — |
 | [C++ Module 3](c++/Module-3/readme.md) | Class and Object — constructors, `this`, returning objects, dangling pointers, dynamic objects, `sort()` | ✓ | — |
 | [C++ Module 5](c++/Module-5/readme.md) | String Class — structure, capacity/modifier methods, iterators, `getline()` + `cin.ignore()`, `stringstream` word splitting | ✓ | ✓ |
+| [C++ Module 6](c++/Module-6/readme.md) | More about Class and String — string constructors, `sort()`, range-based `for`, `reverse()`, word-reversal problem, member functions, copying dynamic objects | ✓ | ✓ |
 | [C++ Mid-Exam](c++/Mid-Exam/readme.md) | 5-problem contest set: sort twice, `sort_it()` returning a heap array, frequency sort with EOF input, best-student class, three-sum | ✓ | — |
 
 ### Extra Practice Sets
@@ -143,10 +144,12 @@ At the end of each note you will find:
 | C++ track — Module 1 (intro to C++) | ✅ done |
 | C++ track — Modules 2–3 (dynamic memory, class & object) + Mid-Exam | ✅ done |
 | C++ track — Module 5 (string class) | ✅ done |
+| C++ track — Module 6 (more about class and string) | ✅ done |
 
-**Current stage:** finished C++ Module 05 (String Class) — the C track is complete through the
-final exam, and the C++ for DSA track has covered Modules 1–3, its Mid-Exam, and Module 05.
-Next up: Module 06 (More about class and string) and the rest of the C++ track as they come.
+**Current stage:** finished C++ Module 06 (More about class and string) — the C track is
+complete through the final exam, and the C++ for DSA track has covered Modules 1–3, its
+Mid-Exam, and Modules 05–06. Next up: Module 07 (Array of objects) and the rest of the
+C++ track as they come.
 
 ---
 
